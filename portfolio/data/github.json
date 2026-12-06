@@ -1,0 +1,134 @@
+{
+  "updatedAt": "2026-12-06T15:51:19.946072+00:00",
+  "publicCount": 21,
+  "repositories": [
+    {
+      "name": "password-spray-scritp-azure",
+      "description": null,
+      "language": null,
+      "html_url": "https://github.com/atreyu2/password-spray-scritp-azure",
+      "updated_at": "2026-11-14T06:11:48Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Top-5-Beginner-Friendly-Azure-Labs-to-Help-You-Pass-AZ-104",
+      "description": " These projects document practical Azure administration and security tasks, including virtual machine deployment, role-based access control, Azure Policy, secure storage, network isolation,  disaster recovery, and least privilege access enforcement.",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Top-5-Beginner-Friendly-Azure-Labs-to-Help-You-Pass-AZ-104",
+      "updated_at": "2026-10-13T16:12:43Z",
+      "stargazers_count": 3
+    },
+    {
+      "name": "STuff-With-A-PIneAPple",
+      "description": "doing cool stuff with Wi-Fi pineapple and AI!!!",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/STuff-With-A-PIneAPple",
+      "updated_at": "2026-06-12T05:04:22Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "pfsense-vlan-segmentation-lab",
+      "description": "Proxmox and pfSense homelab demonstrating VLAN segmentation, firewall policy design, Apache/MariaDB internal services, and NIST SP 800-41 firewall guidance mapping.",
+      "language": "Shell",
+      "html_url": "https://github.com/atreyu2/pfsense-vlan-segmentation-lab",
+      "updated_at": "2026-06-12T04:54:23Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Firewall-Setup-wiith-PFSENe",
+      "description": null,
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Firewall-Setup-wiith-PFSENe",
+      "updated_at": "2026-06-02T13:17:05Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "FileSentinel",
+      "description": "Developed a Python-based IDS to monitor directories, flagging unauthorized file modifications and deletions for integrity testing.",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/FileSentinel",
+      "updated_at": "2026-05-27T17:23:21Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "homelab-ai-stack",
+      "description": null,
+      "language": null,
+      "html_url": "https://github.com/atreyu2/homelab-ai-stack",
+      "updated_at": "2026-05-20T06:55:31Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "active-directory-dc-deployment",
+      "description": "Enterprise Active Directory Domain Controller deployment scripts and runbook",
+      "language": "PowerShell",
+      "html_url": "https://github.com/atreyu2/active-directory-dc-deployment",
+      "updated_at": "2026-05-03T13:09:36Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Sysmon-and-Wazuh-set-up-",
+      "description": "Step-by-step setup of Sysmon and the Wazuh agent on Windows for enhanced endpoint visibility, logging, and SIEM integration.",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Sysmon-and-Wazuh-set-up-",
+      "updated_at": "2026-04-25T16:56:28Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "attack-workflow-simulation",
+      "description": "Simulates real-world attacker behavior (reconnaissance, enumeration, and brute-force attempts) to validate and tune detection rules in Wazuh.",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/attack-workflow-simulation",
+      "updated_at": "2026-04-25T16:55:38Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Iisolate-kali-machine-in-proxmox-",
+      "description": null,
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Iisolate-kali-machine-in-proxmox-",
+      "updated_at": "2026-04-24T05:19:38Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "wazuh-agent-not-showing-fix-dual-nic",
+      "description": "Wazuh agent not showing in dashboard after install — troubleshooting guide for dual-NIC Windows endpoints sending data to wrong network interface. Full fix, root cause, and lab setup explained.",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/wazuh-agent-not-showing-fix-dual-nic",
+      "updated_at": "2026-04-23T18:31:28Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Setting-up-dual-isolated-boxes-to-have-internet-in-proxmox-",
+      "description": null,
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Setting-up-dual-isolated-boxes-to-have-internet-in-proxmox-",
+      "updated_at": "2026-04-23T04:26:39Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Setting-up-windows-drivers-in-Proxmox-",
+      "description": "How to correctly set up drivers in proxmox ",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Setting-up-windows-drivers-in-Proxmox-",
+      "updated_at": "2026-04-23T02:12:29Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Cloud-VPN-Server",
+      "description": "Built and automated Proxmox environments with Ansible/Terraform; configured WireGuard VPN, Nextcloud storage, and Wazuh monitoring for full-stack range simulation.",
+      "language": null,
+      "html_url": "https://github.com/atreyu2/Cloud-VPN-Server",
+      "updated_at": "2025-10-29T17:11:07Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "WebBlock",
+      "description": "block websites using host file ",
+      "language": "Python",
+      "html_url": "https://github.com/atreyu2/WebBlock",
+      "updated_at": "2025-10-29T16:57:21Z",
+      "stargazers_count": 0
+    }
+  ]
+}

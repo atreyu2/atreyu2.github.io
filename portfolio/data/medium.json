@@ -1,0 +1,48 @@
+{
+  "updatedAt": "2026-12-06T15:51:19.946072+00:00",
+  "profile": "https://medium.com/@Atreyuk",
+  "articles": [
+    {
+      "title": "Building a Mini Company Network with Proxmox, pfSense, VLANs, Apache, and MariaDB",
+      "url": "https://medium.com/@Atreyuk/building-a-mini-company-network-with-proxmox-pfsense-vlans-apache-and-mariadb-7ae47eb743e6?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Fri, 12 Jun 2026 05:12:34 GMT"
+    },
+    {
+      "title": "Beyond Deploying a Web App: Building an Azure Security Monitoring and AI Investigation Lab",
+      "url": "https://medium.com/@Atreyuk/beyond-deploying-a-web-app-building-an-azure-security-monitoring-and-ai-investigation-lab-0e35df499893?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Wed, 08 Apr 2026 23:32:13 GMT"
+    },
+    {
+      "title": "Enterprise home lab journey",
+      "url": "https://medium.com/@Atreyuk/enterprise-home-lab-journey-5c395cc8233b?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Mon, 30 Mar 2026 00:01:21 GMT"
+    },
+    {
+      "title": "Building and Validating a Hybrid pfSense ↔ Azure Site-to-Site VPN",
+      "url": "https://medium.com/@Atreyuk/building-and-validating-a-hybrid-pfsense-azure-site-to-site-vpn-d1a6fa0343b0?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Tue, 24 Feb 2026 16:25:04 GMT"
+    },
+    {
+      "title": "Azure Cloud Detection Lab Documentation",
+      "url": "https://medium.com/@Atreyuk/azure-cloud-detection-lab-documentation-525c85e3a952?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Tue, 24 Feb 2026 16:14:08 GMT"
+    },
+    {
+      "title": "Hybrid Infrastructure Security Lab",
+      "url": "https://medium.com/@Atreyuk/cloud-server-documentation-2958d2c70848?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Mon, 23 Feb 2026 05:43:39 GMT"
+    },
+    {
+      "title": "Python IDS",
+      "url": "https://medium.com/@Atreyuk/python-ids-72e917ba2494?source=rss-c3153f290cec------2",
+      "description": "",
+      "publishedAt": "Mon, 23 Feb 2026 05:38:36 GMT"
+    }
+  ]
+}
