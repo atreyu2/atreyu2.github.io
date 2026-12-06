@@ -39,7 +39,7 @@ try:
         rows.extend(batch)
         if len(batch) < 100:
             break
-    fields = ("name", "description", "language", "html_url", "updated_at", "stargazers_count")
+    fields = ("name", "description", "language", "html_url", "updated_at", "stargazers_count", "topics")
     selected = [{k: r.get(k) for k in fields} for r in rows if not r.get("private") and not r.get("fork") and not r.get("archived") and r["name"].lower() not in {"atreyu2.github.io", "valentine", "test-site"}]
     save("github.json", {"updatedAt": now, "publicCount": len(rows), "repositories": selected})
 except Exception as e:
