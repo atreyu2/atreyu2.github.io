@@ -5,7 +5,7 @@ on:
     - cron: '23 */6 * * *'
   push:
     paths:
-      - 'portfolio/config.json'
+      - 'docs/config.json'
       - 'scripts/refresh_portfolio.py'
       - '.github/workflows/portfolio-refresh.yml'
 permissions:
@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add portfolio/data
+          git add docs/data
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public portfolio feeds"
             git push

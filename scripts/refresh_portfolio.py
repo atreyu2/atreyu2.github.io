@@ -3,7 +3,7 @@ import json, os, re, datetime, urllib.request, urllib.parse, xml.etree.ElementTr
 from pathlib import Path
 from html.parser import HTMLParser
 
-ROOT = Path(__file__).resolve().parents[1] / "portfolio"
+ROOT = Path(__file__).resolve().parents[1] / "docs"
 DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 cfg = json.loads((ROOT / "config.json").read_text())
