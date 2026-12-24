@@ -3,6 +3,12 @@
   "profile": "https://medium.com/@Atreyuk",
   "articles": [
     {
+      "title": "How the Vimm’s Lair malware works",
+      "url": "https://medium.com/@Atreyuk/how-the-vimms-lair-malware-works-98adf45030a1",
+      "description": "Independent malware investigation covering behavioral analysis, static inspection, CPU emulation and indicators of compromise.",
+      "publishedAt": "2026-12-24"
+    },
+    {
       "title": "Building a Mini Company Network with Proxmox, pfSense, VLANs, Apache, and MariaDB",
       "url": "https://medium.com/@Atreyuk/building-a-mini-company-network-with-proxmox-pfsense-vlans-apache-and-mariadb-7ae47eb743e6?source=rss-c3153f290cec------2",
       "description": "",
