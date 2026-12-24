@@ -1,54 +1,62 @@
 {
-  "updatedAt": "2026-12-24T17:48:00.430682+00:00",
+  "updatedAt": "2026-12-24T17:54:47.841680+00:00",
   "profile": "https://medium.com/@Atreyuk",
   "articles": [
     {
       "title": "How the Vimm’s Lair malware works",
       "url": "https://medium.com/@Atreyuk/how-the-vimms-lair-malware-works-98adf45030a1?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Thu, 24 Dec 2026 06:57:00 GMT"
+      "description": "How the Vimm’s Lair malware works J. Atreyú Kemp — December 24, 2026 After seeing reports of malicious ROM downloads on Reddit, I wanted to understand what happens when someone runs the malicious download. I used behavioral analysis, static",
+      "publishedAt": "Thu, 24 Dec 2026 06:57:00 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*z5juMlJbibWyd83y8durZA.png"
     },
     {
       "title": "Building a Mini Company Network with Proxmox, pfSense, VLANs, Apache, and MariaDB",
       "url": "https://medium.com/@Atreyuk/building-a-mini-company-network-with-proxmox-pfsense-vlans-apache-and-mariadb-7ae47eb743e6?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Fri, 12 Jun 2026 05:12:34 GMT"
+      "description": "Why I Built This During a recent interview, I was asked about my experience working with firewalls. I understood the general concepts. I knew what allow and block rules were. I understood that firewalls control traffic between networks. But",
+      "publishedAt": "Fri, 12 Jun 2026 05:12:34 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/826/1*VcAvwcfD47o2Wo0x4Dhxlg.jpeg"
     },
     {
       "title": "Beyond Deploying a Web App: Building an Azure Security Monitoring and AI Investigation Lab",
       "url": "https://medium.com/@Atreyuk/beyond-deploying-a-web-app-building-an-azure-security-monitoring-and-ai-investigation-lab-0e35df499893?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Wed, 08 Apr 2026 23:32:13 GMT"
+      "description": "Introduction This project was not meant to be a simple “I deployed a web app in Azure” exercise. The real goal was to build a small Azure security lab that showed a more complete workflow: host an application, secure its secrets, centralize",
+      "publishedAt": "Wed, 08 Apr 2026 23:32:13 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*2zyTBz-mnk3yC5DCzAybbA.png"
     },
     {
       "title": "Enterprise home lab journey",
       "url": "https://medium.com/@Atreyuk/enterprise-home-lab-journey-5c395cc8233b?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Mon, 30 Mar 2026 00:01:21 GMT"
+      "description": "You don’t need expensive gear to build real cybersecurity skills. This is my budget-friendly homelab — built as a full-time student to simulate a small enterprise environment. Instead of chasing a “perfect setup,” I focused on structure and",
+      "publishedAt": "Mon, 30 Mar 2026 00:01:21 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/977/0*LbeJSlG5lxqfEr3n"
     },
     {
       "title": "Building and Validating a Hybrid pfSense ↔ Azure Site-to-Site VPN",
       "url": "https://medium.com/@Atreyuk/building-and-validating-a-hybrid-pfsense-azure-site-to-site-vpn-d1a6fa0343b0?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Tue, 24 Feb 2026 16:25:04 GMT"
+      "description": "Introduction Hybrid cloud environments rarely move everything to the cloud at once. In most real migrations, some workloads remain on-premises while others shift to Azure, creating a need for secure, reliable connectivity between the enviro",
+      "publishedAt": "Tue, 24 Feb 2026 16:25:04 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/975/1*_zlhvimNwE-6vWGEwcH_QA.png"
     },
     {
       "title": "Azure Cloud Detection Lab Documentation",
       "url": "https://medium.com/@Atreyuk/azure-cloud-detection-lab-documentation-525c85e3a952?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Tue, 24 Feb 2026 16:14:08 GMT"
+      "description": "Writer: J Atreyu Kemp Date: July 19, 2025 Introduction A concise guide to deploying Microsoft Sentinel for Windows security event monitoring, writing Kusto queries, building custom analytics rules, and mapping to MITRE ATT&CK. Objectives De",
+      "publishedAt": "Tue, 24 Feb 2026 16:14:08 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/738/1*MOvJwVTbJMayUo-w40_Jiw.png"
     },
     {
       "title": "Hybrid Infrastructure Security Lab",
       "url": "https://medium.com/@Atreyuk/cloud-server-documentation-2958d2c70848?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Mon, 23 Feb 2026 05:43:39 GMT"
+      "description": "Introduction This document outlines the setup of a secure hybrid infrastructure security lab designed for monitoring, logging, secure remote access, and protected file storage. The lab combines on-premises systems with security-focused serv",
+      "publishedAt": "Mon, 23 Feb 2026 05:43:39 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/529/1*dMZhH_7Uzp3nCSMdunGyyw.png"
     },
     {
       "title": "Python IDS",
       "url": "https://medium.com/@Atreyuk/python-ids-72e917ba2494?source=rss-c3153f290cec------2",
-      "description": "",
-      "publishedAt": "Mon, 23 Feb 2026 05:38:36 GMT"
+      "description": "Python File Integrity IDS Project Overview: The Python File Integrity Monitoring (FIM) Tool is designed to track file changes in real time. It monitors file additions, modifications, and deletions to detect unauthorized changes. This tool h",
+      "publishedAt": "Mon, 23 Feb 2026 05:38:36 GMT",
+      "imageUrl": "https://cdn-images-1.medium.com/max/954/1*hsxL3gdPswXxT2EbJblslg.png"
     }
   ]
 }
